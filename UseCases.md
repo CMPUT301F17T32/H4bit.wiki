@@ -1,0 +1,19 @@
+User cases:
+CreateAccount
+AddHabitCase
+ViewHabit
+EditHabit
+DoHabit
+DeleteHabit
+ViewHistory
+ViewHabitEvent
+EditHabitEvent
+DeleteHabitEVENT
+SearchHabitHistory
+ViewHAbitHistoryOnMap
+SearchUsers
+FollowUser
+AcceptFollowRequest
+ViewFollowedUserList
+ViewFollowedUserDetails
+EditAccount
