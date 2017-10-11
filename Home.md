@@ -1,3 +1,4 @@
 Welcome to the H4bit wiki!
 
-document here, test
+I made this little thing for the project at a glance
+https://imgur.com/a/2Eudy
