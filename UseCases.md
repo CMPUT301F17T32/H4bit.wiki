@@ -1,4 +1,4 @@
-User cases:/n
+User cases:\n
 CreateAccount
 AddHabitCase
 ViewHabit
