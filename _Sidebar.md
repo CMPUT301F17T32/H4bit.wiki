@@ -1,5 +1,19 @@
-hello
-
-pls
-
-??
+[Use Cases](https://github.com/CMPUT301F17T32/H4bit/wiki/UseCases)
+1. CreateAccount
+1. AddHabit
+1. ViewHabit
+1. EditHabit
+1. DeleteHabit
+1. DoHabit
+1. ViewHistory
+1. ViewHabitEvent
+1. EditHabitEvent
+1. DeleteHabitEvent
+1. SearchHabitHistory
+1. ViewHabitHistoryOnMap
+1. SearchUsers
+1. SendFollowRequest
+1. AcceptFollowRequest
+1. ViewFollowedUserList
+1. ViewFollowedUserDetails
+1. EditAccount
