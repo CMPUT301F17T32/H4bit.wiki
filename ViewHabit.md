@@ -1,5 +1,5 @@
 * Participating Actors
-    * User
+    * User (Habit Viewer)
 * Goal
     * View the details of the Habit
 * Triggers
