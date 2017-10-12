@@ -1,12 +1,13 @@
 * Participating Actors
-    * e
+    * User
 * Goal
-    * e
+    * Find fellow user with specific username
 * Triggers
-    * e
+    * User presses search button on social screen
 * Precondition
-    * e
+    * User is on social screen
 * Postcondition
-    * e
+    * List of users with username matching input string is displayed
 * Basic Flow
-    1. e
+    1. User enters string
+    2. System returns list of matching results
