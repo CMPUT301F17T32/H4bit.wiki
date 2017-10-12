@@ -1,12 +1,21 @@
 * Participating Actors
-    * e
+    * Habit creator
 * Goal
-    * e
+    * Add a new habit
 * Triggers
-    * e
+    * Habit creator presses the add habit button
 * Precondition
-    * e
+    * Habit creator must be on the main screen 
 * Postcondition
-    * e
+    * Title must be less than 20 characters
+    * Habit reason must be less than 30 characters
+    * At least one day is selected for the habit to occur
+    * On success, return to main screen
 * Basic Flow
-    1. e
+    1. App prompts Habit creator to enter a habit title, start date, and habit reason
+    2. Habit creator enters a habit title, start date, and habit reason
+    3. Habit creator selects the days in which the habit will occur
+    4. Habit creator selects Create button
+    5. App returns user to main screen
+    6. App displays newly created habit
+     
