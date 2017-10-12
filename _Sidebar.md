@@ -10,10 +10,10 @@
 1. [EditHabitEvent](https://github.com/CMPUT301F17T32/H4bit/wiki/EditHabitEvent)
 1. [DeleteHabitEvent](https://github.com/CMPUT301F17T32/H4bit/wiki/DeleteHabitEvent)
 1. [SearchHabitHistory](https://github.com/CMPUT301F17T32/H4bit/wiki/SearchHabitHistory)
-1. ViewHabitHistoryOnMap
-1. SearchUsers
-1. SendFollowRequest
-1. AcceptFollowRequest
-1. ViewFollowedUserList
-1. ViewFollowedUserDetails
-1. EditAccount
+1. [ViewHabitHistoryOnMap](https://github.com/CMPUT301F17T32/H4bit/wiki/ViewHabitHistoryOnMap)
+1. [SearchUsers](https://github.com/CMPUT301F17T32/H4bit/wiki/SearchUsers)
+1. [SendFollowRequest](https://github.com/CMPUT301F17T32/H4bit/wiki/SendFollowRequest)
+1. [AcceptFollowRequest](https://github.com/CMPUT301F17T32/H4bit/wiki/AcceptFollowRequest)
+1. [ViewFollowedUserList](https://github.com/CMPUT301F17T32/H4bit/wiki/ViewFollowedUserList)
+1. [ViewFollowedUserDetails](https://github.com/CMPUT301F17T32/H4bit/wiki/ViewFollowedUserDetails)
+1. [EditAccount](https://github.com/CMPUT301F17T32/H4bit/wiki/EditAccount)
