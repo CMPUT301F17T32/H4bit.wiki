@@ -3,7 +3,7 @@
 1. AddHabit
 1. ViewHabit
 1. EditHabit
-1. DeleteHabit
+1. [DeleteHabit](https://github.com/CMPUT301F17T32/H4bit/wiki/DeleteHabit)
 1. DoHabit
 1. ViewHistory
 1. ViewHabitEvent
