@@ -17,8 +17,8 @@
     6. App displays newly created habit
 * Exceptions
 2. If the title is greater than 20 characters, and/or the habit reason is more than 30 characters 
-2.1 App displays a warning message
-2.2 App returns to step 1
+  2.1 App displays a warning message
+  2.2 App returns to step 1
 3. If the Habit creator does not select a day
-3.1 App displays a warning message
-3.2 App returns to step 1
+  3.1 App displays a warning message
+  3.2 App returns to step 1
