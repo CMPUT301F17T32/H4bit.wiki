@@ -1,19 +1,19 @@
-User cases:\n
-CreateAccount
-AddHabitCase
-ViewHabit
-EditHabit
-DoHabit
-DeleteHabit
-ViewHistory
-ViewHabitEvent
-EditHabitEvent
-DeleteHabitEVENT
-SearchHabitHistory
-ViewHAbitHistoryOnMap
-SearchUsers
-FollowUser
-AcceptFollowRequest
-ViewFollowedUserList
-ViewFollowedUserDetails
-EditAccount
+Use cases:
+1. CreateAccount
+1. AddHabitCase
+1. ViewHabit
+1. EditHabit
+1. DoHabit
+1. DeleteHabit
+1. ViewHistory
+1. ViewHabitEvent
+1. EditHabitEvent
+1. DeleteHabitEVENT
+1. SearchHabitHistory
+1. ViewHAbitHistoryOnMap
+1. SearchUsers
+1. FollowUser
+1. AcceptFollowRequest
+1. ViewFollowedUserList
+1. ViewFollowedUserDetails
+1. EditAccount
