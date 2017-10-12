@@ -1,11 +1,11 @@
 * Participating Actors
     * User who needs to delete a habit.
 * Goal
-    * Delete and existing habit.
+    * Delete an existing habit.
 * Triggers
     * User clicks on delete button.
 * Precondition
-    * User must be in the habit edit screen.
+    * User must be in the habit edit screen of the habit that needs to be deleted.
 * Postcondition
     * On success, the habit is deleted and user returns to the main screen.
 * Basic Flow
