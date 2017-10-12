@@ -16,11 +16,9 @@
     5. App returns user to main screen
     6. App displays newly created habit
 * Exceptions
-    1. ff
-        1.1 ff
-    2. If the title is greater than 20 characters, and/or the habit reason is more than 30 characters 
-    2. App displays a warning message
-    2. App returns to step 1
-    3. If the Habit creator does not select a day
-    3. App displays a warning message
-    3. App returns to step 1
+2. If the title is greater than 20 characters, and/or the habit reason is more than 30 characters 
+2.1 App displays a warning message
+2.2 App returns to step 1
+3. If the Habit creator does not select a day
+3.1 App displays a warning message
+3.2 App returns to step 1
