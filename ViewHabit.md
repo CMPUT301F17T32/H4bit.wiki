@@ -1,12 +1,14 @@
 * Participating Actors
-    * e
+    * User
 * Goal
-    * e
+    * View the details of the Habit
 * Triggers
-    * e
+    * New Habit was added, or the user needs to see dome Habit information
 * Precondition
-    * e
+    * Application is running, user has an account and at least one Habit.
 * Postcondition
-    * e
+    * User can view the details of the Habit and can modify or delete it.
 * Basic Flow
-    1. e
+    1. User opens an application, after his account has been registered and at least 1 habit added.  
+    2. User clicks on a specific habit.  
+    3. User views the details of the selected habit.  
