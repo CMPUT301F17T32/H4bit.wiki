@@ -1,15 +1,15 @@
 ## Use Cases ##
 1. [CreateAccount](https://github.com/CMPUT301F17T32/H4bit/wiki/CreateAccount)
-1. AddHabit
-1. ViewHabit
-1. EditHabit
+1. [AddHabit](https://github.com/CMPUT301F17T32/H4bit/wiki/AddHabit)
+1. [ViewHabit](https://github.com/CMPUT301F17T32/H4bit/wiki/ViewHabit)
+1. [EditHabit](https://github.com/CMPUT301F17T32/H4bit/wiki/EditHabit)
 1. [DeleteHabit](https://github.com/CMPUT301F17T32/H4bit/wiki/DeleteHabit)
-1. DoHabit
-1. ViewHistory
-1. ViewHabitEvent
-1. EditHabitEvent
-1. DeleteHabitEvent
-1. SearchHabitHistory
+1. [DoHabit](https://github.com/CMPUT301F17T32/H4bit/wiki/DoHabit)
+1. [ViewHistory](https://github.com/CMPUT301F17T32/H4bit/wiki/ViewHistory)
+1. [ViewHabitEvent](https://github.com/CMPUT301F17T32/H4bit/wiki/ViewHabitEvent)
+1. [EditHabitEvent](https://github.com/CMPUT301F17T32/H4bit/wiki/EditHabitEvent)
+1. [DeleteHabitEvent](https://github.com/CMPUT301F17T32/H4bit/wiki/DeleteHabitEvent)
+1. [SearchHabitHistory](https://github.com/CMPUT301F17T32/H4bit/wiki/SearchHabitHistory)
 1. ViewHabitHistoryOnMap
 1. SearchUsers
 1. SendFollowRequest
