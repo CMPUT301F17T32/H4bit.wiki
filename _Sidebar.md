@@ -1,4 +1,4 @@
-## [**Use Cases**](https://github.com/CMPUT301F17T32/H4bit/wiki/UseCases) ##
+## Use Cases ##
 1. [CreateAccount](https://github.com/CMPUT301F17T32/H4bit/wiki/CreateAccount)
 1. AddHabit
 1. ViewHabit
