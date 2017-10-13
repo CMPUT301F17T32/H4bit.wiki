@@ -3,7 +3,7 @@
 * [Feature Pipeline](https://github.com/CMPUT301F17T32/H4bit/wiki/Feature-Pipeline)
 * [Glossary and License](https://github.com/CMPUT301F17T32/H4bit/wiki/Glossary-and-License)
 ## Storyboards ##
-* [Main Dialogues](https://github.com/CMPUT301F17T32/H4bit/wiki/Storyboard-Scenario)
+* [Main Dialogues](https://github.com/CMPUT301F17T32/H4bit/wiki/Main-Dialogues)
 * [Storyboard scenario]
 ## Use Cases ##
 1. [CreateAccount](https://github.com/CMPUT301F17T32/H4bit/wiki/CreateAccount)
