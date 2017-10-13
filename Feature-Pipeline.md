@@ -7,8 +7,8 @@
 no more than 30 characters.  
 **Use Case: AddHabit**  
 
-4. As a participant, I want to view a given habit and its details.  
-**Use Case: ViewHabit**
+4. As a participant, I want to view a given habit and its details.    
+**Use Case: ViewHabit**  
 
 5. As a participant, I want to edit the details of a habit of mine.  
 **Use Case: EditHabit**  
@@ -43,13 +43,13 @@ no more than 30 characters.
 2. As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
 **Case Use: SearchHabitHistory**  
 
-3.As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.  
+3. As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.  
 **Use Case: SendFollowRequest**   
-4. As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.
+4. As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.  
 **Use Case: AcceptFollowrRequest**    
-5. As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.
+5. As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.  
 **Use Case: ViewFollowedUserList**  
-6. As a participant, I want to optionally attach my current location to a habit event.  
+  6. As a participant, I want to optionally attach my current location to a habit event.  
 **Use Case: AttachLocation**  
 7. As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list.  
 8. As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.
