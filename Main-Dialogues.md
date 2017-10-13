@@ -67,6 +67,7 @@ A list of people who have accepted the user's follow request. The user can tap o
 # Other User Profile Screen
 
 ![](http://i.imgur.com/3kuCd9C.png)
+![](http://i.imgur.com/E1i7uAd.png)
 
 # View Habit in Map Screen
 
