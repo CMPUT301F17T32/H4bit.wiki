@@ -64,6 +64,9 @@ A list of people who have accepted the user's follow request. The user can tap o
 
 ![](http://i.imgur.com/soMFww3.png)
 
+### From clicking on follower info in the profile screen.
+A list of people the user is following. The user can tap on one to view their profile, as well as accept or ignore follow requests.
+
 # Other User Profile Screen
 
 ![](http://i.imgur.com/3kuCd9C.png)
