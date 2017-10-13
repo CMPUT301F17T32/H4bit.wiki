@@ -18,7 +18,6 @@ no more than 30 characters.
 
 7. As a participant, I want to see what habits I need to do today.
 8. As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.  
-**Use Case: ViewHabitToday**  
 9. As a participant, I want to add a habit event to my habit history when I have done a habit as planned.  
 **Use Case: DoHabit**   
 
@@ -34,47 +33,31 @@ no more than 30 characters.
 16. As a participant, I want to be uniquely identifiable.  
 **Use Case: CreateAccount**  
 17. As a participant, I want to view as a list my habit history, sorted in reverse chronological order (most recent coming first).  
-**Use Case: View History.**  
+**Use Case: ViewHistory.**  
  
 
-* Planned features for version 1.1 (Project part 5)  
+* Planned features for version 1.1 (Project part 5)    
+* User stories taken directly from Project Specification, with the corresponding Use Cases  
 
-    * 
-US 04.02.01
-As a participant, I want to filter my habit history list to show only a particular type of habit.
+1. As a participant, I want to filter my habit history list to show only a particular type of habit.  
+2. As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
+**Case Use: SearchHabitHistory**  
 
-US 04.03.01
-As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
+3.As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.  
+**Use Case: SendFollowRequest**   
+4. As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.
+**Use Case: AcceptFollowrRequest**    
+5. As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.
+**Use Case: ViewFollowedUserList**  
+6. As a participant, I want to optionally attach my current location to a habit event.  
+**Use Case: AttachLocation**  
+7. As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list.  
+8. As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.
+9. As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.  
+**Use Case: ViewHabitHistoryOnMap**  
+10. As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.  
+**Use Case: ________**  
 
-Habit Following and Sharing
-
-US 05.01.01
-As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.
-
-US 05.02.01
-As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.
-
-US 05.03.01
-As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.
-
-Geolocation and Maps
-
-US 06.01.01
-As a participant, I want to optionally attach my current location to a habit event.
-
-US 06.02.01
-As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list.
-
-US 06.03.01
-As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.
-
-US 06.04.01
-As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.
-
-Offline Behavior
-
-US 07.01.01
-As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity
 
 
 
