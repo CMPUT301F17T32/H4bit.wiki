@@ -11,7 +11,7 @@ The middle is a text box for the user to enter their desired username. At the bo
 ![](http://i.imgur.com/ZeTxGm0.png)
 
 ### This is the main screen of the app.
-The top row of buttons navigate to various other screens. The middle is a display with today's habits. The bottom contains the add habit button and view profile button.
+The top row of buttons navigate to various other screens. The middle is a display with today's habits. The bottom contains the add habit button and view profile button. Each habit has a button to edit it on the right.
 
 # Create Habit Screen
 
@@ -36,14 +36,22 @@ Buttons on the top stay from the main habit screen. Habit name, text field, and 
 ![](http://i.imgur.com/Oe2KDwH.png)
 ![](http://i.imgur.com/h7CzRIc.png)
 
-# Edit Habit History Screen
+### From clicking the history button.
+Top buttons remain from the main habit screen. The middle is a list of habit events in reverse chronological order. Tapping on any bring user to the edit habit event screen. The bottom is a search bar. The second image depicts the search screen with results.
+
+# Edit Habit Event Screen
 
 ![](http://i.imgur.com/hcejeuK.png)
 
+### From clicking on a habit event from the habit history screen.
+Top buttons remain from the main habit screen. The middle has text fields with details about the habit event, with the picture. The bottom has a button to delete, and also to edit the location info.
 
 # Profile Screen
 
 ![](http://i.imgur.com/rPkqmLD.png)
+
+### From clicking on the social button from any screen that has it.
+From top to bottom is "me", profile image, username, follower/following info, habit history summary. The top right is a button to navigate to the view habit in map screen.
 
 # Following List Screen
 
