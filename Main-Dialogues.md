@@ -33,3 +33,5 @@ The middle is a text box for the user to enter their desired username. At the bo
 ![](http://i.imgur.com/soMFww3.png)
 
 ![](http://i.imgur.com/3kuCd9C.png)
+
+![](http://i.imgur.com/D8T3kqA.png)
