@@ -10,9 +10,15 @@ The middle is a text box for the user to enter their desired username. At the bo
 ![](http://i.imgur.com/y2LAckJ.png)
 ![](http://i.imgur.com/1H5fMnp.png)
 
+### This is the main screen of the app.
+The top row of buttons navigate to various other screens. The middle is a display with today's habits. The bottom contains the add habit button and view profile button.
+
 # Create Habit Screen
 
 ![](http://i.imgur.com/Pzw0IEE.png)
+
+### From the add habit button.
+Text fields for the user to enter the various data required to create a habit. The button at the bottom submits these results to the system so it can create a new habit.
 
 # Edit Habit Screen
 
