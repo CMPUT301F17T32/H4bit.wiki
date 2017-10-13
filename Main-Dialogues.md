@@ -20,6 +20,10 @@ The top row of buttons navigate to various other screens. The middle is a displa
 ### From the add habit button.
 Text fields for the user to enter the various data required to create a habit. The button at the bottom submits these results to the system so it can create a new habit.
 
+# Edit Habit Screen
+
+![](http://i.imgur.com/CSBirIS.png)
+
 # Do Habit Screen
 
 ![](http://i.imgur.com/V8AUc4G.png)
