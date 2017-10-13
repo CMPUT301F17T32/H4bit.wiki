@@ -1,12 +1,14 @@
 * Participating Actors
-    * e
+    * User
 * Goal
-    * e
+    * To see all habit events on a map
 * Triggers
-    * e
+    * User selects the map button
 * Precondition
-    * e
+    * User has selected habit history
 * Postcondition
-    * e
+    * User is presented with a map of their relative area with habits pinned
 * Basic Flow
-    1. e
+    1. User selects the map icon on the habit history
+    2. User is presented with an interactive map with habit events pinned
+    3. User can select a pin to view the habit event details
