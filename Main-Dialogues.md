@@ -8,12 +8,11 @@ The middle is a text box for the user to enter their desired username. At the bo
 # Main Habit Screen
 
 ![](http://i.imgur.com/QUtT2ZD.png)
+![](http://i.imgur.com/1H5fMnp.png)
 
 # Create Habit Screen
 
 ![](http://i.imgur.com/Pzw0IEE.png)
-
-![](http://i.imgur.com/1H5fMnp.png)
 
 ![](http://i.imgur.com/V8AUc4G.png)
 
