@@ -1,12 +1,14 @@
 * Participating Actors
-    * e
+    * User
 * Goal
-    * e
+    * View a habit and its details
 * Triggers
-    * e
+    * User taps the desired habit event
 * Precondition
-    * e
+    * User is in the habit history screen
+    * There is at least one habit that has been done
 * Postcondition
-    * e
+    * On success, habit event details are displayed
 * Basic Flow
-    1. e
+    1. User taps a habit event
+    2. System returns details of the habit event
