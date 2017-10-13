@@ -33,8 +33,8 @@ Buttons on the top stay from the main habit screen. Habit name, text field, and 
 
 # Habit History Screen
 
-![](http://i.imgur.com/Oe2KDwH.png)
-![](http://i.imgur.com/h7CzRIc.png)
+![](http://i.imgur.com/jDMb6du.png)
+![](http://i.imgur.com/tmz0N1j.png)
 
 ### From clicking the history button.
 Top buttons remain from the main habit screen. The middle is a list of habit events in reverse chronological order. Tapping on any bring user to the edit habit event screen. The bottom is a search bar. The second image depicts the search screen with results.
