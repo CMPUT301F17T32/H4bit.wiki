@@ -1,7 +1,7 @@
 * Glossary
     * Computer words go here
 
-* License
+* License  
 Copyright 2017 Alex Priest, Vlad Kravchenko, James Vo, Ben Hlewka
 
 Licensed under the Apache License, Version 2.0 (the "License");
