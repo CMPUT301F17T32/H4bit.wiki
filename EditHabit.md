@@ -17,9 +17,7 @@
     6. App returns user to main screen.  
 
 * Exceptions
-If the title is greater than 20 characters, and/or the habit reason is more than 30 characters
-App displays a warning message
-App returns to step 2, and keeps the old title.
-If the Habit editor selects an illegal value for a day
-App displays a warning message
-App returns to step 2, and keeps the old date.
+    *If the title is greater than 20 characters, and/or the habit reason is more than 30 characters the app displays a warning message
+    *App returns to step 2, and keeps the old title.
+    *If the Habit editor selects an illegal value for a day the app displays a warning message
+    *App returns to step 2, and keeps the old date.
