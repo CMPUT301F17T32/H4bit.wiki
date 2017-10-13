@@ -1,12 +1,13 @@
 * Participating Actors
-    * e
+    * User
 * Goal
-    * e
+    * To view the details of someone the user is following
 * Triggers
-    * e
+    * User selects a followed from the list
 * Precondition
-    * e
+    * User is on the followed screen and has at least one followed
 * Postcondition
-    * e
+    * User can view the relevant account details of the followed
 * Basic Flow
-    1. e
+    1. User selects a followed user
+    2. User is presented with the relevant account details of the follwed
