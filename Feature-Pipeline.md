@@ -40,7 +40,7 @@ no more than 30 characters.
 * User stories taken directly from Project Specification, with the corresponding Use Cases  
 
 1. As a participant, I want to filter my habit history list to show only a particular type of habit.  
-2. As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
+2. As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.  
 **Case Use: SearchHabitHistory**  
 
 3. As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.  
