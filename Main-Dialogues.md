@@ -20,9 +20,12 @@ The top row of buttons navigate to various other screens. The middle is a displa
 ### From the add habit button.
 Text fields for the user to enter the various data required to create a habit. The button at the bottom submits these results to the system so it can create a new habit.
 
-# Edit Habit Screen
+# Do Habit Screen
 
 ![](http://i.imgur.com/V8AUc4G.png)
+
+### From tapping on a habit in the habit screen
+Buttons on the top stay from the main habit screen. Habit name, text field, and picture import option in the middle. Cancel habit event, or confirm habit event. The bottom right button is for the location feature.
 
 # Habit History Screen
 
