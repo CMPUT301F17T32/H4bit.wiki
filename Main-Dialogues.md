@@ -48,7 +48,7 @@ Top buttons remain from the main habit screen. The middle has text fields with d
 
 # Profile Screen
 
-![](http://i.imgur.com/rPkqmLD.png)
+![](http://i.imgur.com/Grk9xqy.png)
 
 ### From clicking on the social button from any screen that has it.
 From top to bottom is "me", profile image, username, follower/following info, habit history summary. The top right is a button to navigate to the view habit in map screen.
