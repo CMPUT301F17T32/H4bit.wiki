@@ -21,7 +21,6 @@ The middle is a text box for the user to enter their desired username. At the bo
 # Habit History Screen
 
 ![](http://i.imgur.com/Oe2KDwH.png)
-
 ![](http://i.imgur.com/h7CzRIc.png)
 
 # Edit Habit History Screen
