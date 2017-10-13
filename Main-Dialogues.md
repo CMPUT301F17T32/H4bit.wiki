@@ -72,6 +72,12 @@ A list of people the user is following. The user can tap on one to view their pr
 ![](http://i.imgur.com/3kuCd9C.png)
 ![](http://i.imgur.com/E1i7uAd.png)
 
+### From clicking on another user's profile
+Similar to the profile screen, but info is hidden if they have not accepted a follow request from the user.
+
 # View Habit in Map Screen
 
 ![](http://i.imgur.com/D8T3kqA.png)
+
+### From clicking on the map button on a habit.
+Shows location info of habit events on a map. User can search and filter habit events.
