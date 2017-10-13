@@ -1,6 +1,7 @@
 * Glossary
     * User: An average smartphone user, capable of navigating the app and taking advantage of any and all features as intended
-    * Computer words go here
+    * Location tag(Geotagging): the process of adding geographical identification metadata to various media such as a geotagged photograph or video, websites, SMS messages, QR Codes[1] or RSS feeds and is a form of geospatial metadata.   
+
 
 * License  
 
