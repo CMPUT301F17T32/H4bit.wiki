@@ -8,7 +8,6 @@
     * User is in the desired habit event screen 
 * Postcondition
     * On success, habit event details are updated
-    * 
 * Basic Flow
     1. User taps the edit details button
     2. System prompts user to edit the comment
