@@ -1,4 +1,5 @@
 * Glossary
+    * User: An average smartphone user, capable of navigating the app and taking advantage of any and all features as intended
     * Computer words go here
 
 * License  
