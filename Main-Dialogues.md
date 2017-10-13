@@ -57,6 +57,9 @@ From top to bottom is "me", profile image, username, follower/following info, ha
 
 ![](http://i.imgur.com/UK7XYXd.png)
 
+### From clicking on following info in the profile screen.
+A list of people who have accepted the user's follow request. The user can tap on one to view their profile.
+
 # Follower List Screen
 
 ![](http://i.imgur.com/soMFww3.png)
