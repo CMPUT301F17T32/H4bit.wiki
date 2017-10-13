@@ -3,7 +3,7 @@
 * Goal
     * View the details of the Habit
 * Triggers
-    * New Habit was added, or the user needs to see dome Habit information
+    * New Habit was added, the user needs to see some Habit information
 * Precondition
     * Application is running, user has an account and at least one Habit.
 * Postcondition
