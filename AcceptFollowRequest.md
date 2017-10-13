@@ -1,12 +1,13 @@
 * Participating Actors
-    * e
+    * User
 * Goal
-    * e
+    * Accept a follow request
 * Triggers
-    * e
+    * User selects accept on the follow request
 * Precondition
-    * e
+    * User is on the social screen and has a follow request
 * Postcondition
-    * e
+    * User grants follow permissions to the account that sent the request
 * Basic Flow
-    1. e
+    1. User selects the accept follower request button
+    2. Follow request disappears and following permissions are granted
