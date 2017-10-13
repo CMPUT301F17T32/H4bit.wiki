@@ -1,7 +1,7 @@
 * Participating Actors
     * User
 * Goal
-    * View a habit and its details
+    * View a habit event and its details
 * Triggers
     * User taps the desired habit event
 * Precondition
