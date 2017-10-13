@@ -1,12 +1,13 @@
 * Participating Actors
-    * e
+    * User 
 * Goal
-    * e
+    * View the history of completed habits
 * Triggers
-    * e
+    * Touch the history button on the habit screen
 * Precondition
-    * e
+    * On the habit screen
 * Postcondition
-    * e
+    * On success, list of completed habits is displayed
 * Basic Flow
-    1. e
+    1. User taps the history button
+    2. System presents list of completed habits
