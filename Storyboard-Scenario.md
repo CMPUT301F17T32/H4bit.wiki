@@ -3,3 +3,5 @@ Launching the app for the first time without an account
 ![](http://i.imgur.com/dreJARP.png)
 
 The middle is a text box for the user to enter their desired username. At the bottom is a button to submit their username, thus creating the account and taking them to the main habit screen.
+
+http://i.imgur.com/QUtT2ZD.png
