@@ -1,7 +1,7 @@
 ## Information ##
-1. [Home](https://github.com/CMPUT301F17T32/H4bit/wiki)
-1. [Feature Pipeline](https://github.com/CMPUT301F17T32/H4bit/wiki/Feature-Pipeline)
-1. [Glossary and License](https://github.com/CMPUT301F17T32/H4bit/wiki/Glossary-and-License)
+* [Home](https://github.com/CMPUT301F17T32/H4bit/wiki)
+* [Feature Pipeline](https://github.com/CMPUT301F17T32/H4bit/wiki/Feature-Pipeline)
+* [Glossary and License](https://github.com/CMPUT301F17T32/H4bit/wiki/Glossary-and-License)
 
 ## Use Cases ##
 1. [CreateAccount](https://github.com/CMPUT301F17T32/H4bit/wiki/CreateAccount)
