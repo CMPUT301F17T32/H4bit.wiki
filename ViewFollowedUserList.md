@@ -1,12 +1,13 @@
 * Participating Actors
-    * e
+    * User
 * Goal
-    * e
+    * View the list of followed users
 * Triggers
-    * e
+    * User selects followed button on social screen
 * Precondition
-    * e
+    * User is on the social screen
 * Postcondition
-    * e
+    * User is presented with list of followed
 * Basic Flow
-    1. e
+    1. User selects follow button on social screen
+    2. User is presented with list of followed
