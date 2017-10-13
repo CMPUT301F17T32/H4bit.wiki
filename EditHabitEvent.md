@@ -13,7 +13,7 @@
     2. System prompts user to edit the comment
     3. System prompts user to add a photo   
 * Exceptions
-2. If the comment is over 20 characters
+1. If the comment is over 20 characters
     1. System displays a warning message 
-3. If the photo size is over 65536 bytes
+2. If the photo size is over 65536 bytes
     1. System displays a warning message  
