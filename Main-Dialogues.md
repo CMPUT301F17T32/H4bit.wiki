@@ -9,6 +9,8 @@ The middle is a text box for the user to enter their desired username. At the bo
 
 ![](http://i.imgur.com/QUtT2ZD.png)
 
+# Create Habit Scren
+
 ![](http://i.imgur.com/Pzw0IEE.png)
 
 ![](http://i.imgur.com/1H5fMnp.png)
