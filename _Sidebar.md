@@ -22,3 +22,4 @@
 1. [ViewFollowedUserList](https://github.com/CMPUT301F17T32/H4bit/wiki/ViewFollowedUserList)
 1. [ViewFollowedUserDetails](https://github.com/CMPUT301F17T32/H4bit/wiki/ViewFollowedUserDetails)
 1. [EditAccount](https://github.com/CMPUT301F17T32/H4bit/wiki/EditAccount)
+1. [AttachLocation](https://github.com/CMPUT301F17T32/H4bit/wiki/AttachLocation)
