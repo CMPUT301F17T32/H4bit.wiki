@@ -1,12 +1,14 @@
 * Participating Actors
-    * e
+    * User
 * Goal
-    * e
+    * Send a request to follow a specific user
 * Triggers
-    * e
+    * User taps follow button on a profile
 * Precondition
-    * e
+    * On profile screen of a user that isn't already followed/requested
 * Postcondition
-    * e
+    * Request is sent to user, remain on profile screen, follow button is unclickable
 * Basic Flow
-    1. e
+    1. User taps follow button
+    1. System sends follow request
+    1. System makes follow button unclickable
