@@ -1,12 +1,15 @@
 * Participating Actors
-    * e
+    * User
 * Goal
-    * e
+    * To query user's habit history
 * Triggers
-    * e
+    * User selects search button in habit history
 * Precondition
-    * e
+    * User is in habit history
 * Postcondition
-    * e
+    * User's habit history is updated with the search results
 * Basic Flow
-    1. e
+    1. User selects the search button
+    2. User may enter a type/name to query by
+    3. User may enter a comment to query by
+    4. User selects search again and the history is updated to reflect the query results
