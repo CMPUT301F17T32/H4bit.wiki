@@ -27,9 +27,9 @@ Use Case: DoHabit
 12. As a system administrator, I want the storage for each photographic image to be under 65536 bytes.  
 13. As a participant, I want to edit the details of a habit event of mine.  
 Use Case: EditHabit Event    
-12.As a participant, I want to view a given habit event and all its available details.  
+14. As a participant, I want to view a given habit event and all its available details.  
 Use Case: ViewHabitEvent  
-13. As a participant, I want to delete a habit event of mine.    
+15. As a participant, I want to delete a habit event of mine.    
 Use Case: DeleteHabitEvent
 14. As a participant, I want to be uniquely identifiable.  
 Use Case: CreateAccount  
@@ -37,7 +37,8 @@ Use Case: CreateAccount
 Use Case: View History.  
  
 
-* Planned features for version 1.1 (Project part 5)
+* Planned features for version 1.1 (Project part 5)  
+
     * 
 US 04.02.01
 As a participant, I want to filter my habit history list to show only a particular type of habit.
