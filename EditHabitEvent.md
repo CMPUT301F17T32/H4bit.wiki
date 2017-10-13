@@ -1,12 +1,20 @@
 * Participating Actors
-    * e
+    * User
 * Goal
-    * e
+    * Edit a habit event's details
 * Triggers
-    * e
+    * User taps the edit details button
 * Precondition
-    * e
+    * User is in the desired habit event screen 
 * Postcondition
-    * e
+    * On success, habit event details are updated
+    * 
 * Basic Flow
-    1. e
+    1. User taps the edit details button
+    2. System prompts user to edit the comment
+    3. System prompts user to add a photo   
+* Exceptions
+2. If the comment is over 20 characters
+    1. System displays a warning message 
+3. If the photo size is over 65536 bytes
+    1. System displays a warning message  
