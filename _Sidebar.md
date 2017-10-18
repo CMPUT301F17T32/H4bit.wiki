@@ -3,6 +3,9 @@
 * [Feature Pipeline](https://github.com/CMPUT301F17T32/H4bit/wiki/Feature-Pipeline)
 * [Glossary and License](https://github.com/CMPUT301F17T32/H4bit/wiki/Glossary-and-License)
 * [TA Feedback](https://github.com/CMPUT301F17T32/H4bit/wiki/TA-Feedback)
+## UML Testing ##
+* [UML Diagram](https://github.com/CMPUT301F17T32/H4bit/wiki/UML-Diagram)
+* [Unit Testing](https://github.com/CMPUT301F17T32/H4bit/wiki/Unit-Testing)
 ## Storyboards ##
 * [Main Dialogues](https://github.com/CMPUT301F17T32/H4bit/wiki/Main-Dialogues)
 * [Storyboard scenario](https://github.com/CMPUT301F17T32/H4bit/wiki/Storyboard-Scenario)
