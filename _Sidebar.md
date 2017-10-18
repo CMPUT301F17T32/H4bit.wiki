@@ -2,6 +2,7 @@
 * [Home](https://github.com/CMPUT301F17T32/H4bit/wiki)
 * [Feature Pipeline](https://github.com/CMPUT301F17T32/H4bit/wiki/Feature-Pipeline)
 * [Glossary and License](https://github.com/CMPUT301F17T32/H4bit/wiki/Glossary-and-License)
+* [TA Feedback](https://github.com/CMPUT301F17T32/H4bit/wiki/TA-Feedback)
 ## Storyboards ##
 * [Main Dialogues](https://github.com/CMPUT301F17T32/H4bit/wiki/Main-Dialogues)
 * [Storyboard scenario](https://github.com/CMPUT301F17T32/H4bit/wiki/Storyboard-Scenario)
