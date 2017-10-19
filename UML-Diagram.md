@@ -1,0 +1,8 @@
+Insert Picture of UML here
+- Draw Diagram  
+https://docs.google.com/drawings/d/1l6WLfjl-CdApQwIgx8qLf1edxIcPbSUA2  
+- UML data document  
+https://docs.google.com/document/d/1xborzONRlOE-lwxmqoYXNxSKz_SuAeiirL2PObuvtIo/edit?ts=59e93945
+
+
+After we decide on a UML diagram and create the mockup in google draw, we can have someone create a good copy in DIA for project 3 deadline.
