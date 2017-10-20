@@ -1,4 +1,4 @@
-![](https://imgur.com/a/PJIdf)
+[Diagram](https://imgur.com/a/PJIdf)
 
 - Draw Diagram  
 https://docs.google.com/drawings/d/1l6WLfjl-CdApQwIgx8qLf1edxIcPbSUA2  
