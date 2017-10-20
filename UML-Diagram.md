@@ -1,6 +1,6 @@
 [Diagram](https://imgur.com/a/lpgYX)
 
-![](https://imgur.com/a/lpgYX)
+![](https://i.imgur.com/ty5T8qb.png)
 
 - Draw Diagram  
 https://docs.google.com/drawings/d/1l6WLfjl-CdApQwIgx8qLf1edxIcPbSUA2  
