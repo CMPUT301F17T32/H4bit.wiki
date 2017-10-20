@@ -1,5 +1,4 @@
-[Diagram](https://imgur.com/a/lpgYX)
-
+UML Diagram
 ![](https://i.imgur.com/ty5T8qb.png)
 
 - Draw Diagram  
