@@ -1,4 +1,4 @@
-********# Create Account Screen
+# Create Account Screen
 
 ![](http://i.imgur.com/dreJARP.png)
 
