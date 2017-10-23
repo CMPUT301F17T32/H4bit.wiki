@@ -1,6 +1,6 @@
 UML Diagram
 
-![](https://i.imgur.com/ty5T8qb.png)
+![](https://imgur.com/a/1Xv5s.png)
 
 - Draw Diagram  
 https://docs.google.com/drawings/d/1l6WLfjl-CdApQwIgx8qLf1edxIcPbSUA2  
