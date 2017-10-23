@@ -1,7 +1,7 @@
 UML Diagram
 
-![](https://imgur.com/XUtt5MM)
-![this](https://i.imgur.com/ty5T8qb.png)
+
+![my updated uml](https://i.imgur.com/ty5T8qb.png)
 
 - Draw Diagram  
 https://docs.google.com/drawings/d/1l6WLfjl-CdApQwIgx8qLf1edxIcPbSUA2  
