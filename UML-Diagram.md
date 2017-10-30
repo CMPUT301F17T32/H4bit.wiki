@@ -1,7 +1,5 @@
-UML Diagram
-
 Models
-![](https://imgur.com/IxgVziv)
+![Imgur](https://i.imgur.com/IxgVziv.png)
 
 Views
-![](https://imgur.com/jS8OCUM)
+![Imgur](https://i.imgur.com/jS8OCUM.png)
