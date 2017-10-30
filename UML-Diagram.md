@@ -1,7 +1,7 @@
 UML Diagram
 
 Models
-![](https://imgur.com/a/RoHkK)
+![](https://imgur.com/IxgVziv)
 
 Views
-![](https://imgur.com/a/ZO2Nd)
+![](https://imgur.com/jS8OCUM)
