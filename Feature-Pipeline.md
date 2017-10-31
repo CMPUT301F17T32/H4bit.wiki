@@ -2,7 +2,7 @@
 
 *User stories taken directly from Project Specification, with the corresponding Use Cases*
 
-**Use Case: AddHabit** *(October 27)*
+**Use Case: AddHabit** *(November 2)*
 * As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
 * As a participant, I want a habit to have a plan for what days of the week it should regularly occur.
 * As a participant, I want a habit title to be no more than 20 characters and habit reason to be 
