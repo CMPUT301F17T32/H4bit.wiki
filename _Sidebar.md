@@ -2,7 +2,6 @@
 * [Home](https://github.com/CMPUT301F17T32/H4bit/wiki)
 * [Feature Pipeline](https://github.com/CMPUT301F17T32/H4bit/wiki/Feature-Pipeline)
 * [Glossary and License](https://github.com/CMPUT301F17T32/H4bit/wiki/Glossary-and-License)
-* [Changelog](https://github.com/CMPUT301F17T32/H4bit/wiki/Changelog)
 * [TA Feedback](https://github.com/CMPUT301F17T32/H4bit/wiki/TA-Feedback)
 ## UML Testing ##
 * [UML Diagram](https://github.com/CMPUT301F17T32/H4bit/wiki/UML-Diagram)
