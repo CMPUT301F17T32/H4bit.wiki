@@ -1,5 +1,6 @@
 ## Information ##
 * [Home](https://github.com/CMPUT301F17T32/H4bit/wiki)
+* [Project Status](https://github.com/CMPUT301F17T32/H4bit/wiki/Project-Status)
 * [Feature Pipeline](https://github.com/CMPUT301F17T32/H4bit/wiki/Feature-Pipeline)
 * [Glossary and License](https://github.com/CMPUT301F17T32/H4bit/wiki/Glossary-and-License)
 * [TA Feedback](https://github.com/CMPUT301F17T32/H4bit/wiki/TA-Feedback)
