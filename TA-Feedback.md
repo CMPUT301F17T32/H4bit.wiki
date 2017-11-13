@@ -1,4 +1,4 @@
-**Bold** == Completed
+**Bold** = Completed
 
 UML diagram should include controllers
 
