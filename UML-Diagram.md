@@ -1,6 +1,8 @@
 ## Models
-![Imgur](https://i.imgur.com/IxgVziv.png)
-add a system adminstrator
+!(https://i.imgur.com/CPaThCH.png)
 
-## Views/Controllers
-![Imgur](https://i.imgur.com/WUatR6q.png)
+## Views
+!(https://i.imgur.com/f3IfONL.png)
+
+## Controllers
+![Imgur](https://i.imgur.com/LbFqFrZ.png)
