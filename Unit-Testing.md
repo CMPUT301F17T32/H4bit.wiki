@@ -1,2 +1,2 @@
-Create unit tests for all the methods within each class on our UML diagram
-Naturally you can write the methods for the UML models you create.
+All tests that have the complete intended implementation pass.  
+Certain method tests and UI tests do not pass completely just yet, due to certain features and use cases not being fully implemented. 
