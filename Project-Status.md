@@ -34,5 +34,5 @@
 
 
 # Outstanding Issues/Non-functional Features
-* Elasticsearch
+* Habit ordering weird, N/A at the top, shift to bottom
 * Most of social screen
