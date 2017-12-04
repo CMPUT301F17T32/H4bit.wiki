@@ -7,6 +7,7 @@
 * US 01.05.01
 * US 01.06.01
 * US 01.07.01
+* US 01.08.01
 * US 02.01.01
 * US 02.02.01
 * US 02.03.01
@@ -21,7 +22,6 @@
 * US 06.02.01
 
 ### Almost Complete
-* US 01.08.01 (No visual indicator, only stats)
 * US 03.01.01 (User has username, but no online capabilities)
 
 ### Yet to Complete Use Cases
