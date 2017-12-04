@@ -15,23 +15,24 @@
 * US 02.05.01
 * US 02.06.01
 * US 02.07.01
+* US 03.01.01
 * US 04.01.01
 * US 04.02.01
 * US 04.03.01
 * US 06.01.01
 * US 06.02.01
 
-### Almost Complete
-* US 03.01.01 (User has username, but no online capabilities)
-
-### Yet to Complete Use Cases
+### Partially Complete
 * US 05.01.01
-* US 05.02.01
 * US 05.03.01
 * US 06.03.01
-* US 06.04.01
 * US 07.01.01
+
+### Yet to Complete Use Cases
+* US 05.02.01
+* US 06.04.01
+
 
 # Outstanding Issues/Non-functional Features
 * Elasticsearch
-* Entire social screen
+* Most of social screen
