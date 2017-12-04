@@ -1,5 +1,7 @@
 Welcome to the H4bit wiki!
 
+[**Video Demo**](https://youtu.be/NyIyKvlR_Zo)
+
 Note to TA: When pulling the code, you may get errors. Open one of the .class files, and click setup sdk banner at the top, then click try again on run gradle build.  
 
 **Part 4 Update**  
