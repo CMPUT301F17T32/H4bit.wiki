@@ -1,6 +1,4 @@
-**Bold** = Completed
-
-UML diagram should include controllers
-
-**Add dates to the release planning, as in what time things should be finished.**  
-**Show what button gets us where on the storyboard.**
+TA FEEDBACK  
+Polish the UI, don't make it look like the default buttons etc.  
+Better documentation  
+Better tests  
