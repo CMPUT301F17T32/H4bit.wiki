@@ -1,7 +1,7 @@
 Commercial for the app.  
 
 "Dang I keep forgetting to brush my teeth"  
-"This cool new app might be for you!"  
+Friend comes "This cool new app might be for you!"  
 
 - "Select which days and when to start"  
 - Show username, click signup, show main habit home screen  
@@ -18,5 +18,6 @@ Commercial for the app.
 - "Follow your friends and keep each other accountable"
 - Show social screen, view their habit events, show friends habits on a map
 
-
+At the end, "here you can add me"  
+Afterwards guy remembers stuff
 
