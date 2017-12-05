@@ -1,7 +1,7 @@
 **"Live scripted Demo"**  
-- Each of us should play a role in the demo, act out a different scenario using the app  
-- The most important part is making "realistic" location data to show off  
-- Probably just base everything around the U of A with some habits in calgary so they can be filtered out when not nearby
+  - Each of us should play a role in the demo, act out a different scenario using the app  
+  - The most important part is making "realistic" location data to show off  
+  - Probably just base everything around the U of A with some habits in calgary so they can be filtered out when not nearby  
 
 - User1
   - Logs into his account
