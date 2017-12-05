@@ -2,24 +2,29 @@
 Each of us should play a role in the demo, act out a different scenario using the app
 - User1
   - Logs into his account
-  - Creates a habit, commentates his way through his new habit "Use less data"
-  - Creates and back buttons out of the app
-  - Turns off cellular data, logs in in offline mode
-  - Turns his internet back on, clicks habit, does his habit, uploads picture and chooses a location
+  - Creates a new habit "Use less data", adds a comment and sets it to Tuesday, Wednesday
+  - Creates and closes the app
+  - Turns off cellular data, logs in while offline
+  - Turns his internet back on while logged in, clicks habit, does his habit, uploads picture and chooses a location
+  - Goes to his history screen to see the now completed habit
+  - Goes into the social screen to follow <USER2>
+  - "We'll now visit <USER2>'s history screen"
 - User2
-  - logs into his account
-  - has tons of completed habit events
-  - looks at his map with all his habits
-  - searches for the exact event and changes a detail in the comments
-  - views his filtered event on the map
-  - closes app satisfied
+  - Logs into his account
+  - Has tons of habits, goes to history screen
+  - Has tons of completed habit events
+  - Looks at his map with all his habits and how they have completions all over the world
+  - Searches for an event with Name and Comment, to change the comment
+  - Views his filtered event on the map
+  - Goes into social to accept his follow request
+  - Closes app satisfied
 - User 1 again
-  - They go into their social tab to reveal a plethora of habits from their followed users
+  - They go into their social tab to reveal a plethora of habits from the newly followed user
   - They scroll through the list and check out the map of all of them
   - So many so they choose to see only the nearby ones
-  - They decide to follow their friend (user2)
-  - User 2 logs in for the last time, accepts the green follow request
-  - note how the number increases
+
+The most important part is making "realistic" location data to show off  
+Probably just base everything around the U of A with some habits in calgary so they can be filtered out when not nearby
 
 
 **Hands on non presentation style demo**
