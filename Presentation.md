@@ -1,5 +1,8 @@
 **"Live scripted Demo"**  
-Each of us should play a role in the demo, act out a different scenario using the app
+Each of us should play a role in the demo, act out a different scenario using the app  
+The most important part is making "realistic" location data to show off  
+Probably just base everything around the U of A with some habits in calgary so they can be filtered out when not nearby
+
 - User1
   - Logs into his account
   - Creates a new habit "Use less data", adds a comment and sets it to Tuesday, Wednesday
@@ -22,9 +25,6 @@ Each of us should play a role in the demo, act out a different scenario using th
   - They go into their social tab to reveal a plethora of habits from the newly followed user
   - They scroll through the list and check out the map of all of them
   - So many so they choose to see only the nearby ones
-
-The most important part is making "realistic" location data to show off  
-Probably just base everything around the U of A with some habits in calgary so they can be filtered out when not nearby
 
 
 **Hands on non presentation style demo**
