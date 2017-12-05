@@ -17,6 +17,9 @@ Each of us should play a role in the demo, act out a different scenario using th
   - They go into their social tab to reveal a plethora of habits from their followed users
   - They scroll through the list and check out the map of all of them
   - So many so they choose to see only the nearby ones
+  - They decide to follow their friend (user2)
+  - User 2 logs in for the last time, accepts the green follow request
+  - note how the number increases
 
 
 **Hands on non presentation style demo**
