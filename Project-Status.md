@@ -30,4 +30,6 @@
 
 
 # Outstanding Issues/Non-functional Features
-* Wow factor
+* Leftover classes that aren't used, could be cleaned up but left in just in case there is unintended consequences of removal
+  - follow, viewFollowListActivity, LocationController, viewProfileActivity
+* Wow factor (Wow, it doesn't crash)
