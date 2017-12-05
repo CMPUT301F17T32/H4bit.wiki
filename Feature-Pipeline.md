@@ -1,4 +1,23 @@
-## Planned features for version 1 (Project part 4)
+## Planned features for the "future"
+- HabitEvents can have videos
+- A more reliable elasticSearch server during peak hours
+- Microtransactions and lootboxes
+  - Contact EA for help??
+- Facebook integration
+- Twitch.tv habit livestreaming integration
+- AutoHabit feature, app will force you to do the habit automatically
+
+## Planned features for version 1 (Project part 5)
+- Working elasticSearch database (Complete)  
+- Working GeoLocation/mapping features (Complete)
+  - Working current location, and nearest habits (complete)
+- Working social networking features, such as following, requests, followers (Complete)
+- General Polish, improved application/user "flow" (Complete)
+- Documentation with javadoc (Complete)
+
+
+
+## Planned features for version 0 (Project part 4)
 
 *User stories taken directly from Project Specification, with the corresponding Use Cases*
 
