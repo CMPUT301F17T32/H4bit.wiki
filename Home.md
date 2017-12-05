@@ -9,5 +9,3 @@ Note to TA: When pulling the code, you may get errors. Open one of the .class fi
 - Unit testing is done for the major methods of each model. There are some stub methods that do not have testing done for them because we do not actually know if we need them yet, as well as tests on built on objects/methods that have been tested by android engineers already
 - The UML diagram has been updated to reflect the changes made to the models, views, and the controllers we have added (or plan to add for version 5).
 
-I made this little thing for the project at a glance
-https://imgur.com/a/2Eudy
