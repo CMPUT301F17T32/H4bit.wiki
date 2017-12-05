@@ -19,16 +19,15 @@
 * US 04.01.01
 * US 04.02.01
 * US 04.03.01
-* US 06.01.01
-* US 06.02.01
-
-### Partially Complete
 * US 05.01.01
 * US 05.02.01
 * US 05.03.01
+* US 06.01.01
+* US 06.02.01
 * US 06.03.01
-* US 07.01.01
 * US 06.04.01
+* US 07.01.01
+
 
 # Outstanding Issues/Non-functional Features
-* Most of social screen
+* Wow factor
