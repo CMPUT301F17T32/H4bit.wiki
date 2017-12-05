@@ -2,7 +2,7 @@ Welcome to the H4bit wiki!
 
 [**Video Demo**](https://youtu.be/_XTTmBgx-RY)
 
-Note to TA: When pulling the code, you may get errors. Open one of the .class files, and click setup sdk banner at the top, then click try again on run gradle build.  
+Note to TA: When pulling the code, you may get errors. Open one of the .class files, and click setup sdk banner at the top, then click try again on run gradle build.You may also have to rename emptyFace.png to emptyface.png.  
 
 **Part 4 Update**  
 - At least half of the Use cases have been met, which means the app is over halfway complete. Some of the less trivial aspects are still waiting to be tackled, but they will be much more manageable with a "strong" prototype now.  
