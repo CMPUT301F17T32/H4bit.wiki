@@ -24,15 +24,11 @@
 
 ### Partially Complete
 * US 05.01.01
+* US 05.02.01
 * US 05.03.01
 * US 06.03.01
 * US 07.01.01
-
-### Yet to Complete Use Cases
-* US 05.02.01
 * US 06.04.01
 
-
 # Outstanding Issues/Non-functional Features
-* Habit ordering weird, N/A at the top, shift to bottom
 * Most of social screen
